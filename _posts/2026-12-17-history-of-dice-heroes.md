@@ -7,15 +7,17 @@ description: "From Android game 12 years ago to a web game today"
 I always wanted to make games, I became a programmer to make games. Despite this, I only ever shipped a single game — Dice Heroes. I tried to make different games many times before and after. It's really puzzling how I always get annoyed or bored or disappointed with my creations. Almost always. Here is Dice Heroes:
 ![Dice Heroes Map](/assets/history-of-dice-heroes/map.png)
 
+And here is its history:
+
 # First month
 
-12 years ago, I decided to join [an October challenge](https://www.gamedeveloper.com/business/ludum-dare-s-october-challenge-2012) to make a game, take it to market, and earn $1 from it. Somehow, this simple idea with a small scope clicked with me. At the time, I was reading Squidi's three hundred game mechanics cata, and got inspired by his [Dice Warriors idea](https://www.squidi.net/three/entry.php?id=115). Squidi's idea was slightly different than what I ended up doing, but I guess this is how game ideas are typically born. In 2014, I knew ActionScript and Java. Flash was on its way out, so I could realistically only do it for Android. I used [libgdx](https://libgdx.com/). At the time, it only really worked good on Desktop and Android.
+12 years ago, I decided to join [an October challenge](https://www.gamedeveloper.com/business/ludum-dare-s-october-challenge-2012) to make a game, take it to market, and earn $1 from it. Somehow, this simple idea with a small scope clicked with me. At the time, I was reading Squidi's three hundred game mechanics catalogue, and got inspired by his [Dice Warriors idea](https://www.squidi.net/three/entry.php?id=115). Squidi's idea was slightly different than what I ended up doing, but I guess this is how game ideas are typically born. In 2014, I knew ActionScript and Java. Flash was on its way out, so I could realistically only do it for Android. I used [libgdx](https://libgdx.com/). At the time, it only really worked good on Desktop and Android.
 
 Technically, I succefully completed the challenge: on the last day of October, I asked my colleague to test in-app purchases, and he made a successful payment. It immediately crashed the game. But I saw a clear path for this project to becoming a real thing!
 
 # First quarter
 
-First product version of Dice Heroes was released on Android on January 4th, 2014, several. Curiously, on the same date 4 years later, my daughter will be born. Thou I'm getting a bit ahead of myself. Initial version included just 2 classes, warriors and archers. It relied only on dice rolls — later versions would add class abilities with cooldowns, that allow to avoid randomness at some points.
+First product version of Dice Heroes was released on Android on January 4th, 2014, several. Curiously, on the same date 4 years later, my daughter will be born. Thou I'm getting a bit ahead of myself. Initial version included just 2 classes, warriors and archers. It relied only on dice rolls — later versions would add class abilities with cooldowns, that allow avoiding randomness at some points.
 
 ![Dice Heroes Battle](/assets/history-of-dice-heroes/battle.png)
 
@@ -37,19 +39,18 @@ Then we tried making more games, but somehow I kept getting bored or disappointe
 
 # These days (obligatory — and cool! — ai mention)
 
-Dice Heroes got removed from Google Play store because I had to have a valid payment method, but the Play Store account was bound to Russia, and due to Russia's terrible war on Ukraine Google stopped any payments to Russia. At this point, the game didn't get any updates for almost 10 years. I guess I moved on from it. I thought the game was fun, but limited due to being written in Java. Besides, the markets changed significantly...
+Dice Heroes got removed from Google Play store because I had to have a valid payment method, but the Play Store account was bound to Russia, and due to Russia's terrible war on Ukraine Google stopped any payments to Russian developer accounts. At this point, the game didn't get any updates for almost 10 years. I think I could transfer the game to a Sweden-based account, but I didn't. I guess I moved on from it. I thought the game was fun, but limited due to being Android-only. Besides, the markets changed significantly...
 
-In our new agentic era, I kept prototyping various games, still not releasing anything. I guess that's why I decided to get back to Dice Heroes. What is your secret? How is it possible that I can release you, but nothing else?..
+But then the agentic era came! I kept prototyping various games, still not releasing anything. I guess that's why I decided to get back to Dice Heroes. What is your secret? How is it possible that I can release you, but nothing else?..
 
 I had this idea to port Dice Heroes to [Defold](https://defold.com/). This game engine is perfect for starting on the web, while making it easy to port the game elsewhere. I also work on it, BTW. So I guess I'm biased.
 
-So, I set up the agent with a goal of a 1-to-1 port of Dice Heroes to Defold. Since it could run both games together on the same machine, could make screenshots and synthesizes inputs, it was a really smooth sailing. Except, I guess, with the part where "1-to-1" was treated to literally. Freaking genies, always do what they are told... Anyway, I had to stop it at some point where it was really leaning into proper porting such as:
+So, I set up the agent with a goal of a 1-to-1 port of Dice Heroes to Defold. Since it could run both games together on the same machine, could make screenshots and synthesizes inputs, it was a really smooth sailing. Except, I guess, with the part where "1-to-1" was treated to literally. Freaking genies, always do what they are told... Anyway, I had to stop it at some point where it was really leaning into a proper 1-to-1 porting such as:
 - porting LibGDX's particlefx system instead of using Defold's
 - porting java hashing to ensure that values taken from an unordered hash map and then shuffled give the exact same result (this is how random drop was set up on the level)
 
 In addition to a new game mode, we also had to do some changes... Wow.. Stuff changes...
 ![Before and After](/assets/history-of-dice-heroes/before-and-after.jpg)
-
 
 So, now, just a few weeks ago, I released [a web version of Dice Heroes](https://dice.vlaaad.dev/en/)! Check it out!
 
