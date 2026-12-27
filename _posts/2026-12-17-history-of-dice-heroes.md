@@ -5,7 +5,7 @@ description: "From Android game 12 years ago to a web game today"
 ---
 
 I always wanted to make games, I became a programmer to make games. Despite this, I only ever shipped a single game — Dice Heroes. I tried to make different games many times before and after. It's really puzzling how I always get annoyed or bored or disappointed with my creations. Almost always. Here is Dice Heroes:
-![Dice Heroes Map](<Screenshot 2026-12-27 at 20.55.22.png>)
+![Dice Heroes Map](/assets/history-of-dice-heroes/map.png)
 
 # First month
 
@@ -17,7 +17,7 @@ Technically, I succefully completed the challenge: on the last day of October, I
 
 First product version of Dice Heroes was released on Android on January 4th, 2014, several. Curiously, on the same date 4 years later, my daughter will be born. Thou I'm getting a bit ahead of myself. Initial version included just 2 classes, warriors and archers. It relied only on dice rolls — later versions would add class abilities with cooldowns, that allow to avoid randomness at some points.
 
-![Dice Heroes Battle](<Screenshot 2026-12-27 at 20.57.40.png>)
+![Dice Heroes Battle](/assets/history-of-dice-heroes/battle.png)
 
 It was a real game that people somehow found, played and enjoyed!
 
@@ -25,12 +25,13 @@ It was a real game that people somehow found, played and enjoyed!
 
 Me and my then girflriend kept working on the game (she's an illustrator, and made all the graphics — [check out her stuff](https://sashakolesnik.com/)!). We added mages. We added multiplayer. We went abroad for the first time, and posted about Dice Heroes from Spain:
 
-![alt text](<Screenshot 2026-12-27 at 21.06.06.png>)
+![Developers in Spain](/assets/history-of-dice-heroes/spain.png)
 
 # First decade
 
 Me and Sasha got married. We went on a honeymoon to Italy. We later did the calculations, and it turned out the money we spent on honeymoon is more or less equal to the money we earned from Dice Heroes. We completed the game — added shamans, clerics, and a climatic boss battle. My best friend did the music theme. Finally, we open sourced it. Here is a historical about page with us and our cat: 
-![alt text](<Screenshot 2026-12-27 at 21.12.42.png>)
+
+![About page with a cat](/assets/history-of-dice-heroes/about.png)
 
 Then we tried making more games, but somehow I kept getting bored or disappointed with all the prototypes. Then even more life happened, and all game stuff went into background for a while: we got a kid, and we moved from Russia to Sweden. So much stuff happened!
 
@@ -46,7 +47,11 @@ So, I set up the agent with a goal of a 1-to-1 port of Dice Heroes to Defold. Si
 - porting LibGDX's particlefx system instead of using Defold's
 - porting java hashing to ensure that values taken from an unordered hash map and then shuffled give the exact same result (this is how random drop was set up on the level)
 
-So, now, a few weeks ago, I released [a web version of Dice Heroes](https://dice.vlaaad.dev/en/)! Check it out!
+In addition to a new game mode, we also had to do some changes... Wow.. Stuff changes...
+![Before and After](/assets/history-of-dice-heroes/before-and-after.jpg)
+
+
+So, now, just a few weeks ago, I released [a web version of Dice Heroes](https://dice.vlaaad.dev/en/)! Check it out!
 
 # More fun with AI
 
