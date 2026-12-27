@@ -49,7 +49,10 @@ So, I set up the agent with a goal of a 1-to-1 port of Dice Heroes to Defold. Si
 - porting LibGDX's particlefx system instead of using Defold's
 - porting java hashing to ensure that values taken from an unordered hash map and then shuffled give the exact same result (this is how random drop was set up on the level)
 
-In addition to a new game mode, we also had to do some changes... Wow.. Stuff changes...
+Heh.
+
+In addition to ai port, we added a new game mode, and also had to do some other changes:
+
 ![Before and After](/assets/history-of-dice-heroes/before-and-after.jpg)
 
 So, now, just a few weeks ago, I released [a web version of Dice Heroes](https://dice.vlaaad.dev)! Check it out!
