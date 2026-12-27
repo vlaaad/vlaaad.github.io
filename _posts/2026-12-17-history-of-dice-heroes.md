@@ -52,7 +52,7 @@ So, I set up the agent with a goal of a 1-to-1 port of Dice Heroes to Defold. Si
 In addition to a new game mode, we also had to do some changes... Wow.. Stuff changes...
 ![Before and After](/assets/history-of-dice-heroes/before-and-after.jpg)
 
-So, now, just a few weeks ago, I released [a web version of Dice Heroes](https://dice.vlaaad.dev/en/)! Check it out!
+So, now, just a few weeks ago, I released [a web version of Dice Heroes](https://dice.vlaaad.dev)! Check it out!
 
 # More fun with AI
 
